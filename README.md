@@ -127,7 +127,7 @@ Detailed reproduction steps and expected versus actual results are documented in
 ### Step 1: Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/divyajaiswal01/rest-api-testing-framework
 ```
 
 ### Step 2: Navigate to the project directory
